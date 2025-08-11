@@ -3,4 +3,4 @@
 Hola Mundo
 
 ### Para mayor información
-[Escribame aqui](https://github.com/HectorIee/avengers/wiki/Contact)
+[Escribame aqui](Contact)
